@@ -1,5 +1,8 @@
 # excsv-python
 
+> [!IMPORTANT]
+> **This repository is read-only and no longer maintained.** ExCSV continues as [Text Tables](https://texttables.dev) (`.txtab`), and its Python implementation now lives in **[boligolov/txtab-python](https://github.com/boligolov/txtab-python)**. Text Tables is a new format, not a newer version of ExCSV: its tools do not read `.excsv` files.
+
 [![CI](https://github.com/boligolov/excsv-python/actions/workflows/ci.yml/badge.svg)](https://github.com/boligolov/excsv-python/actions/workflows/ci.yml)
 [![ExCSV spec](https://img.shields.io/badge/ExCSV-v0.6-blue)](https://github.com/boligolov/excsv)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
